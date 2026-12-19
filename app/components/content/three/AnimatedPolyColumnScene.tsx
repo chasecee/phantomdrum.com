@@ -2,7 +2,7 @@ import {
   useRef,
   useEffect,
   useState,
-  RefObject,
+  type RefObject,
   useMemo,
   useCallback,
 } from "react";
